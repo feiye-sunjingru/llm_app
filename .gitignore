@@ -13,3 +13,5 @@ uv-env/
 uv.lock
 pyproject.toml
 .python-version
+rag_demo/data/
+rag_demo/vectorstore/
